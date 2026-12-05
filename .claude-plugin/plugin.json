@@ -1,0 +1,9 @@
+{
+  "name": "kevinsookocheff-skills",
+  "version": "1.0.0",
+  "description": "grill-me skill for Claude Code.",
+  "repository": "https://github.com/soofaloofa/skills",
+  "skills": [
+    "./skills/grill-me"
+  ]
+}
