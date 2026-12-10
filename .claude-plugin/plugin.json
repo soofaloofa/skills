@@ -1,9 +1,11 @@
 {
   "name": "kevinsookocheff-skills",
-  "version": "1.0.0",
-  "description": "grill-me skill for Claude Code.",
+  "version": "1.1.0",
+  "description": "grill-me and review-walkthrough skills for Claude Code.",
+  "author": { "name": "Kevin Sookocheff" },
   "repository": "https://github.com/soofaloofa/skills",
   "skills": [
-    "./skills/grill-me"
+    "./skills/grill-me",
+    "./skills/review-walkthrough"
   ]
 }
