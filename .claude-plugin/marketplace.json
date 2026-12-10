@@ -6,11 +6,6 @@
       "name": "kevinsookocheff-skills",
       "source": "./",
       "description": "grill-me skill for Claude Code."
-    },
-    {
-      "name": "ralph-loop",
-      "source": "./plugins/ralph-loop",
-      "description": "Ralph Wiggum loop: run Claude in a loop on the same prompt until task completion."
     }
   ]
 }
