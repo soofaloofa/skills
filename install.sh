@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install grill-me into ~/.claude without the plugin system.
+# Install every skill in skills/ into ~/.claude without the plugin system.
 #   ./install.sh            install
 #   ./install.sh uninstall  remove
 set -euo pipefail
@@ -9,13 +9,18 @@ CLAUDE_DIR="${CLAUDE_DIR:-$HOME/.claude}"
 
 install() {
   mkdir -p "$CLAUDE_DIR/skills"
-  rm -rf "$CLAUDE_DIR/skills/grill-me"
-  cp -R "$SRC/skills/grill-me" "$CLAUDE_DIR/skills/grill-me"
+  for d in "$SRC"/skills/*/; do
+    name="$(basename "$d")"
+    rm -rf "$CLAUDE_DIR/skills/$name"
+    cp -R "$d" "$CLAUDE_DIR/skills/$name"
+  done
   echo "Installed to $CLAUDE_DIR. Restart Claude Code to pick up the changes."
 }
 
 uninstall() {
-  rm -rf "$CLAUDE_DIR/skills/grill-me"
+  for d in "$SRC"/skills/*/; do
+    rm -rf "$CLAUDE_DIR/skills/$(basename "$d")"
+  done
   echo "Uninstalled from $CLAUDE_DIR."
 }
 

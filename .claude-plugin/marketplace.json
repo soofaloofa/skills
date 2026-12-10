@@ -5,7 +5,7 @@
     {
       "name": "kevinsookocheff-skills",
       "source": "./",
-      "description": "grill-me skill for Claude Code."
+      "description": "grill-me and review-walkthrough skills for Claude Code."
     }
   ]
 }
