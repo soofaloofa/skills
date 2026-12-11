@@ -1,16 +1,14 @@
 ---
 name: review-walkthrough
 description: Generates an interactive HTML walkthrough for reviewing code changes. Use only when explicitly called.
-disable-model-invocation: true
 ---
 
 # Review Walkthrough
 
 Generate a self-contained HTML walkthrough of the current branch, with the final
 diff split into logical steps, explanations, and critical review findings. Choose
-the grouping and reading order for comprehension; commit order need not dictate
-either. Invoke as `/review-walkthrough:review-walkthrough` in Claude Code or
-`$review-walkthrough` in Codex.
+the grouping and reading order for comprehension; commit order need not
+dictate either.
 
 ## Capture the branch diff
 
