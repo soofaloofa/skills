@@ -1,10 +1,11 @@
 {
-  "name": "kevinsookocheff-skills",
+  "name": "soofaloofa-skills",
   "version": "1.1.0",
-  "description": "grill-me and review-walkthrough skills for Claude Code.",
+  "description": "General purpose agent skills.",
   "author": { "name": "Kevin Sookocheff" },
   "repository": "https://github.com/soofaloofa/skills",
   "skills": [
+    "./skills/deepdive",
     "./skills/grill-me",
     "./skills/review-walkthrough"
   ]
